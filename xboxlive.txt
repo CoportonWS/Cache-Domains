@@ -5,3 +5,7 @@ assets1.xboxlive.com.nsatc.net
 xvcf1.xboxlive.com
 xvcf2.xboxlive.com
 d1.xboxlive.com
+
+# Xbox 360 content
+download.xbox.com
+download.xbox.com.edgesuite.net
