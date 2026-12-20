@@ -1,0 +1,2 @@
+*.c2r.ts.cdn.office.net
+*.tscdn.m365.static.microsoft

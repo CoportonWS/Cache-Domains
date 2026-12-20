@@ -161,6 +161,31 @@
 			"name": "iosupdate",
 			"description": "iOS Update",
 			"domain_files": ["iosupdates.txt"]
+		},
+		{
+			"name": "office",
+			"description": "Microsoft Office downloads",
+			"domain_files": ["office.txt"]
+		},
+		{
+			"name": "adobe",
+			"description": "Adobe updates",
+			"domain_files": ["adobe.txt"]
+		},
+		{
+			"name": "antivirus",
+			"description": "Antivirus updates",
+			"domain_files": ["antivirus.txt"]
+		},
+		{
+			"name": "phoneupdates",
+			"description": "Phone updates and app stores",
+			"domain_files": ["phoneupdates.txt"]
+		},
+		{
+			"name": "mobilegames",
+			"description": "Mobile game files",
+			"domain_files": ["mobilegames.txt"]
 		}
 	]
 }

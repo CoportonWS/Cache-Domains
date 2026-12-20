@@ -1,0 +1,10 @@
+asia-sysupakdl.vivoglobal.com
+asia-sysupawdl.vivoglobal.com
+in-sysup-akdl.vivoglobal.com
+asia-exthemewsdl.vivoglobal.com
+otafsg-cost-az.coloros.com
+file.update.miui.com
+file.market.xiaomi.com
+t7.a.market.xiaomi.com
+ai-model-cdn.engine.miui.com
+s3.tcllauncher.com

@@ -1,0 +1,9 @@
+s01-global-cdn.centurygame.com
+gof-gloabl-cdn.akamaized.net
+got-global-cdn.akamaized.net
+media07.gameloft.com
+survivalres.walgames.com
+survivalres-ak.walgames.com
+policewarres-ak.walgames.com
+a11.gdl.easebar.com
+cdn.deadtarget.info
