@@ -16,6 +16,9 @@ save upstream bandwidth, and improve delivery speeds on multi-device networks.
 - Support for dedicated cache IPs, shared cache IPs, and multiple cache nodes
 - Coverage for popular platforms including Steam, Epic Games, Blizzard, Riot,
   PlayStation, Xbox, Nintendo, Windows Update, and more
+- Additional groups for mobile games, phone updates, Microsoft Office, Adobe,
+  antivirus updates, and common software downloads
+- A readable `display_name` for every service
 
 ## Use cases
 
@@ -36,7 +39,28 @@ This repository is useful for:
 | [`faq.md`](faq.md) | Common questions and operational guidance |
 
 Lines beginning with `#` are comments. Entries beginning with `*.` represent
-wildcard subdomains.
+wildcard subdomains; `*.example.com` does not include `example.com` itself.
+A file that holds only comments is a service with no known working hostname.
+
+### Service index
+
+Each entry in `cache_domains.json` looks like this:
+
+```json
+{
+  "name": "office",
+  "display_name": "Microsoft Office",
+  "description": "Microsoft Office downloads",
+  "domain_files": ["office.txt"]
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `name` | Stable identifier. Used in `config.json` and commonly in cache keys, so do not rename it |
+| `display_name` | Name for people, for dashboards and reports. Safe to change |
+| `description` | Short note about the service |
+| `domain_files` | The `.txt` files that belong to the service |
 
 ## Quick start
 
@@ -91,16 +115,23 @@ Generated files are written beneath `scripts/output/`. Review them before
 installing them into a production DNS or proxy configuration. See the
 [`scripts` documentation](scripts/README.md) for implementation-specific steps.
 
+A generated file contains only what comes from these lists. If your live
+configuration has rules of its own, such as RPZ passthrough entries, back it up
+and merge them instead of replacing the file.
+
 ## Supported service groups
 
 The current index includes:
 
-- Game platforms: Steam, Epic Games, Blizzard/Battle.net, EA/Origin, Ubisoft,
-  Riot Games, Rockstar Games, and Wargaming
-- Consoles and devices: PlayStation, Xbox Live, Nintendo, and iOS updates
-- Games and publishers: Call of Duty, PUBG Mobile, Warframe, Path of Exile,
-  The Elder Scrolls Online, Daybreak, ArenaNet, and others
-- Software delivery: Windows Update and other common software CDNs
+- Game platforms: Steam, Epic Games, Blizzard/Battle.net, EA Origin, Ubisoft
+  Connect, Riot Games, Rockstar Games, and Wargaming
+- Consoles and devices: PlayStation, Xbox Live, Nintendo, iOS updates, and
+  Android phone updates
+- Games and publishers: Call of Duty, PUBG Mobile, Mobile Legends, other mobile
+  games, Warframe, Final Fantasy XIV, The Elder Scrolls Online, Daybreak,
+  ArenaNet, and others
+- Software delivery: Windows Update, Microsoft Office, Adobe, antivirus
+  updates, and common software downloads
 
 Refer to [`cache_domains.json`](cache_domains.json) for the authoritative and
 current list.
@@ -117,6 +148,18 @@ When proposing a change:
    verified as cacheable content endpoints.
 5. Avoid authentication, account, telemetry, API, and manifest endpoints unless
    they are demonstrably safe and necessary for content caching.
+6. Do not add wildcards that cover a whole shared CDN, such as `*.akamai.net`.
+   DNS servers can apply them to any website that is an alias of that CDN.
+7. Do not add connectivity checks, certificate checks (OCSP/CRL), or ad hosts.
+8. Do not include client addresses, internal server names, or raw logs in an
+   issue or pull request.
+
+## Finding new hostnames
+
+Your cache access log shows which hostnames already reach the cache. A good
+candidate serves large files that are the same for every user, over HTTP.
+Traffic that is HTTPS only passes through the cache and cannot be stored, so
+adding such a hostname saves nothing.
 
 ## Important notes
 
@@ -134,4 +177,7 @@ More answers are available in the [FAQ](faq.md).
 ## License
 
 Distributed under the [MIT License](LICENSE).
+
+The list format, the generator scripts, and part of the hostnames come from
+[uklans/cache-domains](https://github.com/uklans/cache-domains).
 

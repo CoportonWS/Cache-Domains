@@ -7,3 +7,6 @@ uupdate.avast.com
 *.mwti.net
 mmfiles.amp.mcafee.com
 acs.pandasoftware.com
+personal.avira-update.com
+sadownload.mcafee.com
+bincdn.kaspersky-labs.com

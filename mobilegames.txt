@@ -7,3 +7,14 @@ survivalres-ak.walgames.com
 policewarres-ak.walgames.com
 a11.gdl.easebar.com
 cdn.deadtarget.info
+prod-encdn-ak.pgr-game.com
+mho.cdn.garenanow.com
+cdn-fco.garenanow.com
+dl.kgid.garenanow.com
+dominationsgame.akamaized.net
+cdn1-20000104-us.eggtartgame.com
+qjnncdn.elexapp.com
+qjnncdn.akamaized.net
+mafiacdn-ak.phantixgames.com
+ffs-cdn-akamai.centurygame.com
+globalphoenixclientupdate.dl-game-tree.com

@@ -2,71 +2,85 @@
 	"cache_domains": [
 		{
 			"name": "arenanet",
+			"display_name": "ArenaNet (Guild Wars)",
 			"description": "CDN for guild wars, HoT",
 			"domain_files": ["arenanet.txt"]
 		},
 		{
 			"name": "blizzard",
+			"display_name": "Blizzard",
 			"description": "CDN for blizzard/battle.net",
 			"domain_files": ["blizzard.txt"]
 		},
 		{
 			"name": "blur",
+			"display_name": "Blur",
 			"description": "CDN for Blur LAN CE",
 			"domain_files": ["blur.txt"]
 		},
 		{
 			"name": "bsg",
+			"display_name": "Battle State Games",
 			"description": "CDN for Battle State Games, Tarkov",
 			"domain_files": ["bsg.txt"]
 		},
 		{
 			"name": "cityofheroes",
+			"display_name": "City of Heroes",
 			"description": "CDN for City of Heroes (Homecoming)",
 			"domain_files": ["cityofheroes.txt"]
 		},
 		{
 			"name": "cod",
+			"display_name": "Call of Duty",
 			"description": "CDN for Call of Duty",
 			"domain_files": ["cod.txt"]
 		},
 		{
 			"name": "daybreak",
+			"display_name": "Daybreak",
 			"description": "Daybreak games CDN",
 			"domain_files": ["daybreak.txt"]
 		},
 		{
 			"name": "epicgames",
+			"display_name": "Epic Games",
 			"description": "CDN for Epic Games",
 			"domain_files": ["epicgames.txt"]
 		},
 		{
 			"name": "frontier",
+			"display_name": "Frontier Games",
 			"description": "CDN for frontier games",
 			"domain_files": ["frontier.txt"]
 		},
 		{
 			"name": "mobilelegends",
+			"display_name": "Mobile Legends",
 			"description": "CDN for Mobile Legends",
 			"domain_files": ["mobilelegends.txt"]
 		},
 		{
 			"name": "nexusmods",
+			"display_name": "Nexus Mods",
 			"description": "Nexus mods / skyrim content",
 			"domain_files": ["nexusmods.txt"]
 		},
 		{
 			"name": "neverwinter",
+			"display_name": "Neverwinter",
 			"description": "Cryptic CDN for Neverwinter",
 			"domain_files": ["neverwinter.txt"]
 		},
 		{
 			"name": "nintendo",
+			"display_name": "Nintendo",
 			"description": "CDN for Nintendo consoles and download servers",
 			"domain_files": ["nintendo.txt"]
 		},
 		{
 			"name": "origin",
+			"display_name": "EA Origin",
 			"description": "CDN for origin",
 			"notes": "Should be enabled for HTTP traffic only or with a HTTPS proxy else origin client download fails",
 			"mixed_content": true,
@@ -74,116 +88,139 @@
 		},
 		{
 			"name": "pathofexile",
+			"display_name": "Path of Exile",
 			"description": "CDN for Path Of Exile",
 			"domain_files": ["pathofexile.txt"]
 		},
 		{
 			"name": "pirate101",
+			"display_name": "Pirate101",
 			"description": "CDN for KingsIsle Pirate101 MMO",
 			"domain_files": ["pirate101.txt"]
 		},
 		{
 			"name": "pubgmobile",
+			"display_name": "PUBG Mobile",
 			"description": "CDN for PUBG Mobile",
 			"domain_files": ["pubgmobile.txt"]
 		},
 		{
 			"name": "renegadex",
+			"display_name": "Renegade X",
 			"description": "CDN for Renegade X",
 			"domain_files": ["renegadex.txt"]
 		},
 		{
 			"name": "riot",
+			"display_name": "Riot Games",
 			"description": "CDN for riot games",
 			"domain_files": ["riot.txt"]
 		},
 		{
 			"name": "rockstar",
+			"display_name": "Rockstar Games",
 			"description": "CDN for rockstar games",
 			"domain_files": ["rockstar.txt"]
 		},
 		{
 			"name": "sony",
+			"display_name": "PlayStation",
 			"description": "CDN for sony / playstation",
 			"domain_files": ["sony.txt"]
 		},
 		{
 			"name": "square",
+			"display_name": "Final Fantasy XIV",
 			"description": "CDN for Final Fantasy XIV",
 			"domain_files": ["square.txt"]
 		},
 		{
 			"name": "steam",
+			"display_name": "Steam",
 			"description": "CDN for steam platform",
 			"domain_files": ["steam.txt"]
 		},
 		{
 			"name": "teso",
+			"display_name": "Elder Scrolls Online",
 			"description": "CDN for The Elder Scrolls Online",
 			"domain_files": ["teso.txt"]
 		},
 		{
 			"name": "uplay",
+			"display_name": "Ubisoft Connect",
 			"description": "CDN for uplay downloader",
 			"domain_files": ["uplay.txt"]
 		},
 		{
 			"name": "warframe",
+			"display_name": "Warframe",
 			"description": "CDN for Warframe",
 			"domain_files": ["warframe.txt"]
 		},
 		{
 			"name": "wargaming",
+			"display_name": "Wargaming",
 			"description": "CDN for wargaming.net",
 			"domain_files": ["wargaming.net.txt"]
 		},
 		{
 			"name": "wizard101",
+			"display_name": "Wizard101",
 			"description": "CDN for KingsIsle Wizard101 MMO",
 			"domain_files": ["wizard101.txt"]
 		},
 		{
 			"name": "wsus",
+			"display_name": "Windows Update (WSUS)",
 			"description": "CDN for windows updates",
 			"domain_files": ["windowsupdates.txt"]
 		},
 		{
 			"name": "xboxlive",
+			"display_name": "Xbox Live",
 			"description": "CDN for xboxlive",
 			"domain_files": ["xboxlive.txt"]
 		},
 		{
 			"name": "softwares",
+			"display_name": "Software downloads",
 			"description": "CDN for Common Softwares",
 			"domain_files": ["softwares.txt"]
 		},
 		{
 			"name": "iosupdate",
+			"display_name": "iOS updates",
 			"description": "iOS Update",
 			"domain_files": ["iosupdates.txt"]
 		},
 		{
 			"name": "office",
+			"display_name": "Microsoft Office",
 			"description": "Microsoft Office downloads",
 			"domain_files": ["office.txt"]
 		},
 		{
 			"name": "adobe",
+			"display_name": "Adobe updates",
 			"description": "Adobe updates",
 			"domain_files": ["adobe.txt"]
 		},
 		{
 			"name": "antivirus",
+			"display_name": "Antivirus updates",
 			"description": "Antivirus updates",
 			"domain_files": ["antivirus.txt"]
 		},
 		{
 			"name": "phoneupdates",
+			"display_name": "Phone updates",
 			"description": "Phone updates and app stores",
 			"domain_files": ["phoneupdates.txt"]
 		},
 		{
 			"name": "mobilegames",
+			"display_name": "Mobile games",
 			"description": "Mobile game files",
 			"domain_files": ["mobilegames.txt"]
 		}

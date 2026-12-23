@@ -10,11 +10,11 @@ The list is maintained primarily for people running LAN parties / gaming events,
 
 ## How do I use this list?
 
-There are multiple ways to use this list in a caching solution. See [the readme](https://github.com/uklans/cache-domains#usage) for more information.
+There are multiple ways to use this list in a caching solution. See [the readme](README.md#quick-start) for more information.
 
 ## Do you recommend any cache solutions?
 
-Many of the maintainers of this repo also contribute to [the lancachenet project](https://github.com/lancachenet/monolithic) which uses this list as its source of host names.
+[lancachenet monolithic](https://github.com/lancachenet/monolithic) works with lists in this format. It uses the upstream uklans list by default, so point it at this repository to use these hostnames.
 
 ## Why isn't *some other service* on the list?
 
@@ -28,7 +28,7 @@ There are several reasons why a particular service / CDN / website might not be 
 
 3. It's not a good cache target / it would not get a good hit ratio. Game downloads are a great cache target because they are large, remain the same for every user and are likely to be downloaded multiple times at a LAN. Other hostnames that only serve dynamic or media files, or content that is not likely to be downloaded multiple times is not a good cache target and can waste valuable storage space on your cache server. This can lead to potentially more valuable content being evicted from the cache due to low space.
 
-4. We simply don't yet have a tested list of hostnames for it yet. This is the category you can help with - if you have something that doesn't fall into one of the above reasons not to include it, we would love to review your PR. See [the readme](https://github.com/uklans/cache-domains) for instructions on how to add a new CDN.
+4. We simply don't yet have a tested list of hostnames for it yet. This is the category you can help with - if you have something that doesn't fall into one of the above reasons not to include it, we would love to review your PR. See [the readme](README.md#contributing) for instructions on how to add a new CDN.
 
 ## SNI Proxy / HTTPS
 

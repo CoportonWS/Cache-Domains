@@ -8,6 +8,10 @@ configuration which can be utilised with:
 * Dnsmasq
 * Unbound
 * AdGuard Home
+* BIND (Response Policy Zone)
+* Squid (domain lists, not DNS)
+
+The scripts need Bash and `jq`, and must be run from this directory.
 
 ## Usage
 
@@ -33,8 +37,19 @@ configuration which can be utilised with:
 }
 ```
 3. Run generation script relative to your DNS implementation: `bash create-dnsmasq.sh`.
+   A service that is not listed under `cache_domains` is left out, unless there is a `default` entry.
 4. Copy files from `output/{dnsmasq,unbound}/*` to the respective locations for Dnsmasq/Unbound.
 5. Restart Dnsmasq or Unbound.
+
+### Notes for BIND users
+
+1. Run `bash create-rpz.sh`, or `bash create-rpz.sh example.lan` to use your own base domain
+   (the default is `lancache.net`). The zone file is written to `output/rpz/`.
+2. The output holds only the hostnames of these lists. Passthrough or other rules of your own
+   are not in it: back up the live zone and merge them before replacing it.
+3. The serial number is the date followed by `01`. If you generate twice on one day and have
+   secondary servers, raise the serial by hand.
+4. Check the file with `named-checkzone rpz.lancache.net output/rpz/db.rpz.lancache.net`, then reload BIND.
 
 ### Notes for Dnsmasq users
 

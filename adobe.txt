@@ -4,3 +4,6 @@ ardownload3.adobe.com
 ccmdl.adobe.com
 acroipm.adobe.com
 acroipm2.adobe.com
+agsupdate.adobe.com
+swupdl.adobe.com
+download.adobe.com

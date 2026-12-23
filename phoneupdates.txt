@@ -8,3 +8,6 @@ file.market.xiaomi.com
 t7.a.market.xiaomi.com
 ai-model-cdn.engine.miui.com
 s3.tcllauncher.com
+in-exthemewsdl.vivoglobal.com
+t14.market.xiaomi.com
+bg0.market.xiaomi.com

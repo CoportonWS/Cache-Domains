@@ -1,2 +1,3 @@
 lancache.steamcontent.com
 *.steamcontent.com
+steampipe.akamaized.net
