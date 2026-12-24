@@ -1,8 +1,5 @@
-*.avcdn.net
-*.ff.avast.com
 ncc.avast.com
 uupdate.avast.com
-*.u.avast.com
 *.cdn.bitdefender.net
 *.mwti.net
 mmfiles.amp.mcafee.com
